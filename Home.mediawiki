@@ -1,0 +1,8 @@
+Introduction 👍 
+This is nothing but just the learning Project,These are the things which I learn from the Project.
+1. How to Create Repository
+2. How to Create Branch
+3. How to merge the Data
+4. How to Pull the request
+5. Clone the Project
+
